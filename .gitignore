@@ -1,0 +1,7 @@
+# Private or working files: never publish
+*.jpeg
+*.jpg
+*.zip
+CLAUDE.md
+.claude/
+.DS_Store
